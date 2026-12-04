@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/crgimenes/filo v0.1.5
-	github.com/gomarkdown/markdown v0.0.0-20261130145839-248d44e01036
+	github.com/gomarkdown/markdown v0.0.0-20261203163025-8cdbd496c265
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/testcontainers/testcontainers-go v0.42.0
@@ -75,7 +75,7 @@ require (
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
-	modernc.org/libc v1.82.14 // indirect
+	modernc.org/libc v1.83.0 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.1 // indirect
 )
