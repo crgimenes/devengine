@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/crgimenes/filo v0.1.6
-	github.com/gomarkdown/markdown v0.0.0-20261214172538-5eb045d7c8d0
+	github.com/gomarkdown/markdown v0.0.0-20261217192233-f2869ef1dd94
 	github.com/jackc/pgx/v5 v5.13.0
 	github.com/microcosm-cc/bluemonday v1.0.27
 	github.com/testcontainers/testcontainers-go v0.42.0
